@@ -1,7 +1,7 @@
+import React, { useState } from 'react';
+import logo from './assets/logo.png'; // Added logo import
 // Enhanced SAMS Energy Landing Page
 // Combines improvements from the 320-line version with restored hero section, form, animations, and accessibility
-
-import React from "react";
 
 const brandColors = {
   green: "#214C28",
@@ -132,7 +132,7 @@ export default function SamsEnergy() {
       {/* Header */}
       <header>
         <div className="logo-wrapper">
-          <img src="/logo192.png" alt="SAMS Energy logo" />
+          <img src={logo} alt="SAMS Energy logo" />
         </div>
         <div className="tagline">Powering a Sustainable Future</div>
       </header>
@@ -194,7 +194,7 @@ export default function SamsEnergy() {
 
       {/* Footer */}
       <footer>
-        <div className="logo-wrapper"><img src="/logo192.png" alt="SAMS Energy logo" /></div>
+        <div className="logo-wrapper"><img src={logo} alt="SAMS Energy logo" /></div>
         <p>123 Solar Blvd, Dubai, UAE</p>
         <div className="social">
           <a href="https://facebook.com/samsenergy">Facebook</a>|
@@ -205,7 +205,7 @@ export default function SamsEnergy() {
       </footer>
 
       {/* WhatsApp */}
-      <a href="https://wa.me/971501234567" className="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+      <a href="https://wa.me/971569798334" className="whatsapp-btn" target="_blank" rel="noopener noreferrer">
         <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
       </a>
     </>
