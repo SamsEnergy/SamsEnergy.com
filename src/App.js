@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
-import logo from './assets/logo.png'; // Added logo import
 // Enhanced SAMS Energy Landing Page
 // Combines improvements from the 320-line version with restored hero section, form, animations, and accessibility
+
+import React from "react";
 
 const brandColors = {
   green: "#214C28",
@@ -132,7 +132,7 @@ export default function SamsEnergy() {
       {/* Header */}
       <header>
         <div className="logo-wrapper">
-          <img src={logo} alt="SAMS Energy logo" />
+          <img src="/logo.png" alt="SAMS Energy logo" />
         </div>
         <div className="tagline">Powering a Sustainable Future</div>
       </header>
@@ -188,13 +188,13 @@ export default function SamsEnergy() {
             <button type="submit" className="submit-btn">Request a Quote</button>
           </form>
           <p>Email: <a href="mailto:info@samsenergy.com">info@samsenergy.com</a></p>
-          <p>Phone: <a href="tel:+971501234567">+971 50 123 4567</a></p>
+          <p>Phone: <a href="tel:+971569798334">+971 569 798 334</a></p>
         </section>
       </main>
 
       {/* Footer */}
       <footer>
-        <div className="logo-wrapper"><img src={logo} alt="SAMS Energy logo" /></div>
+        <div className="logo-wrapper"><img src="/logo.png" alt="SAMS Energy logo" /></div>
         <p>123 Solar Blvd, Dubai, UAE</p>
         <div className="social">
           <a href="https://facebook.com/samsenergy">Facebook</a>|
